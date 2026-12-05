@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Chakravyu, please cite the Zenodo deposit."
+title: "Chakravyu: A Five-Ring Cyber Deception Architecture for Personal and Small-Organisation Defence"
+authors:
+  - family-names: Aggarwal
+    given-names: Vibhav
+    orcid: "https://orcid.org/0009-0000-7686-7119"
+date-released: "2026-11-21"
+version: "2"
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21528512"
+    description: "Zenodo deposit v2 (version of record pending journal decision)"
+repository-code: "https://github.com/Vibhav-Aggarwal/chakravyu-cyber-deception"
+abstract: >
+  Chakravyu proposes a five-ring concentric cyber-deception architecture
+  designed for personal and small-organisation defence, usable on commodity
+  hardware with minimal maintenance budget.
