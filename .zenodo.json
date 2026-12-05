@@ -1,0 +1,12 @@
+{
+  "title": "Chakravyu: A Five-Ring Cyber Deception Architecture for Personal and Small-Organisation Defence",
+  "creators": [
+    {"name": "Aggarwal, Vibhav", "orcid": "0009-0000-7686-7119", "affiliation": "Lala Labs"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["cyber deception", "honeypots", "home-lab security", "small-organisation defence"],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "communities": []
+}
